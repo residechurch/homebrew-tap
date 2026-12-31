@@ -27,6 +27,7 @@ module Homebrew
         def self.match?(url)
           URL_MATCH_REGEX.match?(url)
         end
+
         sig { returns(TrueClass) }
         def self.strategy_present?
           true
